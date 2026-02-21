@@ -1,1 +1,7 @@
-[]
+[
+    {
+        "subject": "You have been preapproved.",
+        "body": "Congrats, you have a new credit offer.",
+        "ground_truth": null
+    }
+]
